@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Quiz Master - Test Your Knowledge</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- =========================
+             START SCREEN
+        ========================== -->
+
+        <section id="start-screen" class="screen">
+
+            <div class="logo">🧠 Quiz Master</div>
+
+            <h1>Test Your Knowledge</h1>
+
+            <p class="subtitle">
+                Choose a category and challenge yourself!
+            </p>
+
+            <h3>Select Your Category</h3>
+
+            <div class="category-container">
+
+                <button class="category-btn active"
+                        data-category="html">
+                    🌐 HTML
+                </button>
+
+                <button class="category-btn"
+                        data-category="css">
+                    🎨 CSS
+                </button>
+
+                <button class="category-btn"
+                        data-category="javascript">
+                    ⚡ JavaScript
+                </button>
+
+            </div>
+
+            <div class="quiz-info">
+                <div>
+                    <span>📝</span>
+                    <p>5 Questions</p>
+                </div>
+
+                <div>
+                    <span>⏱️</span>
+                    <p>15 Seconds Each</p>
+                </div>
+
+                <div>
+                    <span>🏆</span>
+                    <p>Earn Points</p>
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">
+                Start Quiz →
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+             QUIZ SCREEN
+        ========================== -->
+
+        <section id="quiz-screen" class="screen hidden">
+
+            <div class="quiz-header">
+
+                <div>
+                    <span class="small-label">CATEGORY</span>
+                    <h3 id="current-category">HTML</h3>
+                </div>
+
+                <div class="timer-box">
+                    <span>⏱️</span>
+                    <span id="timer">15</span>
+                    <span>sec</span>
+                </div>
+
+            </div>
+
+
+            <!-- Progress bar -->
+
+            <div class="progress-info">
+
+                <span id="question-number">
+                    Question 1 of 5
+                </span>
+
+                <span id="score">
+                    Score: 0
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progress-fill"></div>
+
+            </div>
+
+
+            <!-- Question -->
+
+            <div class="question-box">
+
+                <h2 id="question">
+                    Question will appear here
+                </h2>
+
+            </div>
+
+
+            <!-- Answer buttons -->
+
+            <div id="answers-container"
+                 class="answers-container">
+
+            </div>
+
+
+            <!-- Feedback -->
+
+            <p id="feedback"></p>
+
+
+            <!-- Next button -->
+
+            <button id="next-btn"
+                    class="primary-btn hidden">
+
+                Next Question →
+
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+             RESULT SCREEN
+        ========================== -->
+
+        <section id="result-screen" class="screen hidden">
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p class="subtitle">
+                Great job! Here is your result.
+            </p>
+
+            <div class="result-card">
+
+                <h2 id="final-score">0 / 5</h2>
+
+                <p>Total Correct Answers</p>
+
+                <div class="percentage" id="percentage">
+                    0%
+                </div>
+
+                <h3 id="result-message">
+                    Keep Learning!
+                </h3>
+
+            </div>
+
+            <button id="restart-btn"
+                    class="primary-btn">
+
+                🔄 Play Again
+
+            </button>
+
+            <button id="home-btn"
+                    class="secondary-btn">
+
+                Back to Home
+
+            </button>
+
+        </section>
+
+    </div>
+
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
